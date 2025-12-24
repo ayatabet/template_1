@@ -1,0 +1,44 @@
+{
+  "id": "modern-clean",
+  "name": "Modern Clean",
+  "version": "1.0.0",
+  "author": "Intern Team",
+  "description": "A clean, modern storefront template with RTL/LTR support.",
+  "rtl": true,
+  "defaultColors": {
+    "primary": "#1E90FF",
+    "secondary": "#FFD700",
+    "background": "#FFFFFF"
+  },
+  "configurableColors": ["primary", "secondary", "background"],
+  "sections": [
+    "Header",
+    "Hero",
+    "ProductGrid",
+    "CategoryList",
+    "Cart",
+    "Footer"
+  ],
+  "categories": [
+    { "id":1,
+      "slug":"electronics",
+      "name": {"en": "Electronics", "ar": "إكسسوارات"},
+      "image":"https://via.placeholder.com/250x180?text=Electronics"
+     },
+      { "id":2,
+      "slug":"fashion",
+      "name": { "en": "Fashion", "ar": "أزياء" },
+      "image":"https://via.placeholder.com/250x180?text=Fashion"
+     },
+      { "id":3,
+      "slug":"groceries",
+      "name": { "en": "Groceries", "ar": "بقالة" },
+      "image":"https://via.placeholder.com/250x180?text=Groceries"
+     },
+      { "id":4,
+      "slug":"homeandgarden",
+      "name": { "en": "Home & Garden", "ar": "المنزل والحديقة" },
+      "image":"https://via.placeholder.com/250x180?text=Home+%26+Garden"
+     }
+  ]
+}
